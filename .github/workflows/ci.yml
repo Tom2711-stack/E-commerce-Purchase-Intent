@@ -32,8 +32,8 @@ jobs:
         run: ruff check app src dashboard tests
 
       - name: Run tests
-        run: pytest -m pytest -q
-        env: 
+        run: python -m pytest -q
+        env:
           PYTHONPATH: .
 
       - name: Build Docker images
