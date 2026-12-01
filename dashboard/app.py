@@ -665,4 +665,4 @@ elif page == "Performance Metrics":
     st.info(
         f"These results were calculated using the saved Logistic Regression "
         f"pipeline and a decision threshold of {decision_threshold}."
-)
+    )
