@@ -597,12 +597,13 @@ elif page == "Performance Metrics":
     st.write("Evaluation results of the final Logistic Regression model.")
 
     # Final Logistic Regression evaluation results
-    accuracy = 0.7721
-    precision = 0.3879
-    recall = 0.7798
-    f1_score = 0.5181
-    pr_auc = 0.5519
-    roc_auc = 0.8475
+    accuracy = 0.8296
+    precision = 0.4705
+    recall = 0.6764
+    f1_score = 0.5550
+    pr_auc = 0.5599
+    roc_auc = 0.8499
+    decision_threshold = 0.6
 
     # Display metric cards
     col1, col2, col3 = st.columns(3)
@@ -662,6 +663,6 @@ elif page == "Performance Metrics":
     """)
 
     st.info(
-        "These metrics are from the recorded Logistic Regression evaluation. "
-        "They are not a newly calculated evaluation."
-    )
+        f"These results were calculated using the saved Logistic Regression "
+        f"pipeline and a decision threshold of {decision_threshold}."
+)

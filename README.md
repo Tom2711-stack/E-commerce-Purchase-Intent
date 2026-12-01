@@ -102,6 +102,23 @@ After comparing the results, I selected a tuned Logistic Regression pipeline as 
 
 The trained model and its decision threshold are saved as separate files. The prediction service loads these saved files, so there is no need to train the model again whenever the application starts.
 
+### Final Saved Model Evaluation
+
+The final Logistic Regression pipeline was evaluated separately using the saved model and the decision threshold of 0.6.
+
+| Metric | Final Score |
+|---|---:|
+| Accuracy | 0.8296 |
+| Precision | 0.4705 |
+| Recall | 0.6764 |
+| F1-score | 0.5550 |
+| PR-AUC | 0.5599 |
+| ROC-AUC | 0.8499 |
+
+The decision threshold is stored in `models/decision_threshold.joblib` and loaded by the prediction API.
+
+These results represent the final saved model evaluation and are separate from the earlier model-comparison experiment results.
+
 ## Explainable AI
 
 I used two different techniques to understand how the model makes its predictions.
