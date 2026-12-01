@@ -449,6 +449,8 @@ elif page == "Model Comparison":
                 "LightGBM",
                 "CatBoost",
                 "SMOTE Logistic Regression",
+                "Random Forest",
+                "XGBoost",
             ],
             "Accuracy": [0.7721, 0.7929, 0.7979, 0.7900, 0.7683],
             "Precision": [0.3879, 0.3485, 0.4167, 0.4070, 0.3821],

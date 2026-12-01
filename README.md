@@ -97,6 +97,8 @@ I used several classification metrics for evaluation, especially PR-AUC and reca
 | LightGBM                  | 0.7979   | 0.4167    | 0.7162 | 0.5268   | 0.5408 | 0.8403  |
 | CatBoost                  | 0.7900   | 0.4070    | 0.7374 | 0.5245   | 0.5645 | 0.8479  |
 | SMOTE Logistic Regression | 0.7683   | 0.3821    | 0.7692 | 0.5106   | 0.5486 | 0.8437  |
+| Random Forest | 0.8567 | 0.5049 | 0.5782 | 0.5587 | 0.5340 | 0.8416 |
+| XGBoost | 0.7979 | 0.4143 | 0.7056 | 0.5228 | 0.5378 | 0.8391 |
 
 After comparing the results, I selected a tuned Logistic Regression pipeline as the final model for real-time predictions.
 
